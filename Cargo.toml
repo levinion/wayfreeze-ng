@@ -1,0 +1,11 @@
+[package]
+name = "wayfreeze-ng"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk4 = "0.10.3"
+gtk4-layer-shell = "0.7.1"
+anyhow = "1.0.102"
+libwayshot = "0.7.3"
+image = { version = "0.25", default-features = false }
